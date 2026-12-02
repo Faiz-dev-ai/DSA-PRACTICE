@@ -6,18 +6,415 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **2** | 0 | 2 | 0 | `2026-10-25` |
+| **3** | 0 | 3 | 0 | `2026-12-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (2)
+### DSA (3)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1004. Count all subsequences with sum K](./DSA/General/count-all-subsequences-with-sum-k) | [PY](./DSA/General/count-all-subsequences-with-sum-k/solution.py) | ⚪ Unspecified | `General` | `2026-10-25` |
 | 0002 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
+| 0003 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
+
+### 1-two-sum (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1 Two Sum](./1-two-sum) | [two-sum](./1-two-sum/two-sum.py) | 🟡 Medium | `General` | `2026-08-29` |
+
+### 1013-fibonacci-number (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1013 Fibonacci Number](./1013-fibonacci-number) | [fibonacci-number](./1013-fibonacci-number/fibonacci-number.py) | 🟡 Medium | `General` | `2026-10-12` |
+
+### 1046-max-consecutive-ones-iii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1046 Max Consecutive Ones Iii](./1046-max-consecutive-ones-iii) | [max-consecutive-ones-iii](./1046-max-consecutive-ones-iii/max-consecutive-ones-iii.py) | 🟡 Medium | `General` | `2026-10-07` |
+
+### 1056-capacity-to-ship-packages-within-d-days (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1056 Capacity To Ship Packages Within D Days](./1056-capacity-to-ship-packages-within-d-days) | [capacity-to-ship-packages-within-d-days](./1056-capacity-to-ship-packages-within-d-days/capacity-to-ship-packages-within-d-days.py) | 🟡 Medium | `General` | `2026-09-10` |
+
+### 1078-remove-outermost-parentheses (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1078 Remove Outermost Parentheses](./1078-remove-outermost-parentheses) | [remove-outermost-parentheses](./1078-remove-outermost-parentheses/remove-outermost-parentheses.py) | 🟡 Medium | `Recursion` | `2026-10-06` |
+
+### 1231-replace-elements-with-greatest-element-on-right-side (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1231 Replace Elements With Greatest Element On Right Side](./1231-replace-elements-with-greatest-element-on-right-side) | [replace-elements-with-greatest-element-on-right-side](./1231-replace-elements-with-greatest-element-on-right-side/replace-elements-with-greatest-element-on-right-side.py) | 🟡 Medium | `General` | `2026-09-02` |
+
+### 128-longest-consecutive-sequence (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [128 Longest Consecutive Sequence](./128-longest-consecutive-sequence) | [longest-consecutive-sequence](./128-longest-consecutive-sequence/longest-consecutive-sequence.py) | 🟡 Medium | `General` | `2026-09-02` |
+
+### 13-roman-to-integer (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [13 Roman To Integer](./13-roman-to-integer) | [roman-to-integer](./13-roman-to-integer/roman-to-integer.py) | 🟡 Medium | `General` | `2026-10-10` |
+
+### 136-single-number (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [136 Single Number](./136-single-number) | [single-number](./136-single-number/single-number.py) | 🟡 Medium | `General` | `2026-08-30` |
+
+### 14-longest-common-prefix (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [14 Longest Common Prefix](./14-longest-common-prefix) | [longest-common-prefix](./14-longest-common-prefix/longest-common-prefix.py) | 🟡 Medium | `General` | `2026-10-07` |
+
+### 1406-subtract-the-product-and-sum-of-digits-of-an-integer (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1406 Subtract The Product And Sum Of Digits Of An Integer](./1406-subtract-the-product-and-sum-of-digits-of-an-integer) | [subtract-the-product-and-sum-of-digits-of-an-integer](./1406-subtract-the-product-and-sum-of-digits-of-an-integer/subtract-the-product-and-sum-of-digits-of-an-integer.py) | 🟡 Medium | `General` | `2026-10-17` |
+
+### 1408-find-the-smallest-divisor-given-a-threshold (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1408 Find The Smallest Divisor Given A Threshold](./1408-find-the-smallest-divisor-given-a-threshold) | [find-the-smallest-divisor-given-a-threshold](./1408-find-the-smallest-divisor-given-a-threshold/find-the-smallest-divisor-given-a-threshold.py) | 🟡 Medium | `General` | `2026-09-10` |
+
+### 1444-number-of-steps-to-reduce-a-number-to-zero (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1444 Number Of Steps To Reduce A Number To Zero](./1444-number-of-steps-to-reduce-a-number-to-zero) | [number-of-steps-to-reduce-a-number-to-zero](./1444-number-of-steps-to-reduce-a-number-to-zero/number-of-steps-to-reduce-a-number-to-zero.py) | 🟡 Medium | `General` | `2026-10-15` |
+
+### 151-reverse-words-in-a-string (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [151 Reverse Words In A String](./151-reverse-words-in-a-string) | [reverse-words-in-a-string](./151-reverse-words-in-a-string/reverse-words-in-a-string.py) | 🟡 Medium | `Strings` | `2026-09-14` |
+
+### 153-find-minimum-in-rotated-sorted-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [153 Find Minimum In Rotated Sorted Array](./153-find-minimum-in-rotated-sorted-array) | [find-minimum-in-rotated-sorted-array](./153-find-minimum-in-rotated-sorted-array/find-minimum-in-rotated-sorted-array.py) | 🟡 Medium | `Arrays` | `2026-09-06` |
+
+### 1586-longest-subarray-of-1s-after-deleting-one-element (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1586 Longest Subarray Of 1s After Deleting One Element](./1586-longest-subarray-of-1s-after-deleting-one-element) | [longest-subarray-of-1s-after-deleting-one-element](./1586-longest-subarray-of-1s-after-deleting-one-element/longest-subarray-of-1s-after-deleting-one-element.py) | 🟡 Medium | `Arrays` | `2026-10-07` |
+
+### 1603-running-sum-of-1d-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1603 Running Sum Of 1d Array](./1603-running-sum-of-1d-array) | [running-sum-of-1d-array](./1603-running-sum-of-1d-array/running-sum-of-1d-array.py) | 🟡 Medium | `Arrays` | `2026-10-18` |
+
+### 1605-minimum-number-of-days-to-make-m-bouquets (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1605 Minimum Number Of Days To Make M Bouquets](./1605-minimum-number-of-days-to-make-m-bouquets) | [minimum-number-of-days-to-make-m-bouquets](./1605-minimum-number-of-days-to-make-m-bouquets/minimum-number-of-days-to-make-m-bouquets.py) | 🟡 Medium | `General` | `2026-09-09` |
+
+### 162-find-peak-element (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [162 Find Peak Element](./162-find-peak-element) | [find-peak-element](./162-find-peak-element/find-peak-element.py) | 🟡 Medium | `General` | `2026-09-07` |
+
+### 1646-kth-missing-positive-number (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1646 Kth Missing Positive Number](./1646-kth-missing-positive-number) | [kth-missing-positive-number](./1646-kth-missing-positive-number/kth-missing-positive-number.py) | 🟡 Medium | `General` | `2026-09-11` |
+
+### 169-majority-element (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [169 Majority Element](./169-majority-element) | [majority-element](./169-majority-element/majority-element.py) | 🟡 Medium | `General` | `2026-08-31` |
+
+### 1737-maximum-nesting-depth-of-the-parentheses (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1737 Maximum Nesting Depth Of The Parentheses](./1737-maximum-nesting-depth-of-the-parentheses) | [maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py) | 🟡 Medium | `Recursion` | `2026-10-06` |
+
+### 1791-richest-customer-wealth (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1791 Richest Customer Wealth](./1791-richest-customer-wealth) | [richest-customer-wealth](./1791-richest-customer-wealth/richest-customer-wealth.py) | 🟡 Medium | `General` | `2026-10-19` |
+
+### 1878-check-if-array-is-sorted-and-rotated (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1878 Check If Array Is Sorted And Rotated](./1878-check-if-array-is-sorted-and-rotated) | [check-if-array-is-sorted-and-rotated](./1878-check-if-array-is-sorted-and-rotated/check-if-array-is-sorted-and-rotated.py) | 🟡 Medium | `Arrays` | `2026-08-30` |
+
+### 189-rotate-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [189 Rotate Array](./189-rotate-array) | [rotate-array](./189-rotate-array/rotate-array.py) | 🟡 Medium | `Arrays` | `2026-08-29` |
+
+### 1993-sum-of-all-subset-xor-totals (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1993 Sum Of All Subset Xor Totals](./1993-sum-of-all-subset-xor-totals) | [sum-of-all-subset-xor-totals](./1993-sum-of-all-subset-xor-totals/sum-of-all-subset-xor-totals.py) | 🟡 Medium | `Recursion` | `2026-10-22` |
+
+### 2047-find-a-peak-element-ii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [2047 Find A Peak Element Ii](./2047-find-a-peak-element-ii) | [find-a-peak-element-ii](./2047-find-a-peak-element-ii/find-a-peak-element-ii.py) | 🟡 Medium | `General` | `2026-09-13` |
+
+### 205-isomorphic-strings (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [205 Isomorphic Strings](./205-isomorphic-strings) | [isomorphic-strings](./205-isomorphic-strings/isomorphic-strings.py) | 🟡 Medium | `Strings` | `2026-10-08` |
+
+### 2050-count-good-numbers (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [2050 Count Good Numbers](./2050-count-good-numbers) | [count-good-numbers](./2050-count-good-numbers/count-good-numbers.py) | 🟡 Medium | `General` | `2026-10-20` |
+
+### 2058-concatenation-of-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [2058 Concatenation Of Array](./2058-concatenation-of-array) | [concatenation-of-array](./2058-concatenation-of-array/concatenation-of-array.py) | 🟡 Medium | `Arrays` | `2026-10-19` |
+
+### 209-minimum-size-subarray-sum (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [209 Minimum Size Subarray Sum](./209-minimum-size-subarray-sum) | [minimum-size-subarray-sum](./209-minimum-size-subarray-sum/minimum-size-subarray-sum.py) | 🟡 Medium | `Arrays` | `2026-10-28` |
+
+### 217-contains-duplicate (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [217 Contains Duplicate](./217-contains-duplicate) | [contains-duplicate](./217-contains-duplicate/contains-duplicate.py) | 🟡 Medium | `General` | `2026-10-08` |
+
+### 219-contains-duplicate-ii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [219 Contains Duplicate Ii](./219-contains-duplicate-ii) | [contains-duplicate-ii](./219-contains-duplicate-ii/contains-duplicate-ii.py) | 🟡 Medium | `General` | `2026-10-08` |
+
+### 22-generate-parentheses (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [22 Generate Parentheses](./22-generate-parentheses) | [generate-parentheses](./22-generate-parentheses/generate-parentheses.py) | 🟡 Medium | `Recursion` | `2026-10-19` |
+
+### 2271-rearrange-array-elements-by-sign (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [2271 Rearrange Array Elements By Sign](./2271-rearrange-array-elements-by-sign) | [rearrange-array-elements-by-sign](./2271-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.py) | 🟡 Medium | `Arrays` | `2026-09-01` |
+
+### 231-power-of-two (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [231 Power Of Two](./231-power-of-two) | [power-of-two](./231-power-of-two/power-of-two.py) | 🟡 Medium | `General` | `2026-10-14` |
+
+### 240-search-a-2d-matrix-ii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [240 Search A 2d Matrix Ii](./240-search-a-2d-matrix-ii) | [search-a-2d-matrix-ii](./240-search-a-2d-matrix-ii/search-a-2d-matrix-ii.py) | 🟡 Medium | `Binary-Search` | `2026-09-12` |
+
+### 242-valid-anagram (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [242 Valid Anagram](./242-valid-anagram) | [valid-anagram](./242-valid-anagram/valid-anagram.py) | 🟡 Medium | `Strings` | `2026-10-06` |
+
+### 26-remove-duplicates-from-sorted-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [26 Remove Duplicates From Sorted Array](./26-remove-duplicates-from-sorted-array) | [remove-duplicates-from-sorted-array](./26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py) | 🟡 Medium | `Arrays` | `2026-08-29` |
+
+### 28-find-the-index-of-the-first-occurrence-in-a-string (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [28 Find The Index Of The First Occurrence In A String](./28-find-the-index-of-the-first-occurrence-in-a-string) | [find-the-index-of-the-first-occurrence-in-a-string](./28-find-the-index-of-the-first-occurrence-in-a-string/find-the-index-of-the-first-occurrence-in-a-string.py) | 🟡 Medium | `Strings` | `2026-10-09` |
+
+### 283-move-zeroes (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [283 Move Zeroes](./283-move-zeroes) | [move-zeroes](./283-move-zeroes/move-zeroes.py) | 🟡 Medium | `General` | `2026-08-28` |
+
+### 290-word-pattern (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [290 Word Pattern](./290-word-pattern) | [word-pattern](./290-word-pattern/word-pattern.py) | 🟡 Medium | `General` | `2026-10-08` |
+
+### 3-longest-substring-without-repeating-characters (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [3 Longest Substring Without Repeating Characters](./3-longest-substring-without-repeating-characters) | [longest-substring-without-repeating-characters](./3-longest-substring-without-repeating-characters/longest-substring-without-repeating-characters.py) | 🟡 Medium | `Strings` | `2026-10-07` |
+
+### 326-power-of-three (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [326 Power Of Three](./326-power-of-three) | [power-of-three](./326-power-of-three/power-of-three.py) | 🟡 Medium | `General` | `2026-10-14` |
+
+### 33-search-in-rotated-sorted-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [33 Search In Rotated Sorted Array](./33-search-in-rotated-sorted-array) | [search-in-rotated-sorted-array](./33-search-in-rotated-sorted-array/search-in-rotated-sorted-array.py) | 🟡 Medium | `Binary-Search` | `2026-09-05` |
+
+### 342-power-of-four (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [342 Power Of Four](./342-power-of-four) | [power-of-four](./342-power-of-four/power-of-four.py) | 🟡 Medium | `General` | `2026-10-14` |
+
+### 344-reverse-string (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [344 Reverse String](./344-reverse-string) | [reverse-string](./344-reverse-string/reverse-string.py) | 🟡 Medium | `Strings` | `2026-10-12` |
+
+### 35-search-insert-position (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [35 Search Insert Position](./35-search-insert-position) | [search-insert-position](./35-search-insert-position/search-insert-position.py) | 🟡 Medium | `Binary-Search` | `2026-09-04` |
+
+### 377-combination-sum-iv (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [377 Combination Sum Iv](./377-combination-sum-iv) | [combination-sum-iv](./377-combination-sum-iv/combination-sum-iv.py) | 🟡 Medium | `Recursion` | `2026-10-24` |
+
+### 39-combination-sum (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [39 Combination Sum](./39-combination-sum) | [combination-sum](./39-combination-sum/combination-sum.py) | 🟡 Medium | `Recursion` | `2026-10-26` |
+
+### 46-permutations (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [46 Permutations](./46-permutations) | [permutations](./46-permutations/permutations.py) | 🟡 Medium | `Recursion` | `2026-10-30` |
+
+### 47-permutations-ii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [47 Permutations Ii](./47-permutations-ii) | [permutations-ii](./47-permutations-ii/permutations-ii.py) | 🟡 Medium | `Recursion` | `2026-11-02` |
+
+### 53-maximum-subarray (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [53 Maximum Subarray](./53-maximum-subarray) | [maximum-subarray](./53-maximum-subarray/maximum-subarray.py) | 🟡 Medium | `Arrays` | `2026-09-01` |
+
+### 540-single-element-in-a-sorted-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [540 Single Element In A Sorted Array](./540-single-element-in-a-sorted-array) | [single-element-in-a-sorted-array](./540-single-element-in-a-sorted-array/single-element-in-a-sorted-array.py) | 🟡 Medium | `Arrays` | `2026-09-08` |
+
+### 560-subarray-sum-equals-k (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [560 Subarray Sum Equals K](./560-subarray-sum-equals-k) | [subarray-sum-equals-k](./560-subarray-sum-equals-k/subarray-sum-equals-k.py) | 🟡 Medium | `Arrays` | `2026-10-28` |
+
+### 67-add-binary (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [67 Add Binary](./67-add-binary) | [add-binary](./67-add-binary/add-binary.py) | 🟡 Medium | `Binary-Search` | `2026-10-25` |
+
+### 70-climbing-stairs (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [70 Climbing Stairs](./70-climbing-stairs) | [climbing-stairs](./70-climbing-stairs/climbing-stairs.py) | 🟡 Medium | `General` | `2026-10-13` |
+
+### 74-search-a-2d-matrix (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [74 Search A 2d Matrix](./74-search-a-2d-matrix) | [search-a-2d-matrix](./74-search-a-2d-matrix/search-a-2d-matrix.py) | 🟡 Medium | `Binary-Search` | `2026-09-11` |
+
+### 75-sort-colors (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [75 Sort Colors](./75-sort-colors) | [sort-colors](./75-sort-colors/sort-colors.py) | 🟡 Medium | `General` | `2026-08-31` |
+
+### 78-subsets (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [78 Subsets](./78-subsets) | [subsets](./78-subsets/subsets.py) | 🟡 Medium | `Recursion` | `2026-10-20` |
+
+### 8-string-to-integer-atoi (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [8 String To Integer Atoi](./8-string-to-integer-atoi) | [string-to-integer-atoi](./8-string-to-integer-atoi/string-to-integer-atoi.py) | 🟡 Medium | `Strings` | `2026-10-10` |
+
+### 800-letter-case-permutation (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [800 Letter Case Permutation](./800-letter-case-permutation) | [letter-case-permutation](./800-letter-case-permutation/letter-case-permutation.py) | 🟡 Medium | `Recursion` | `2026-10-20` |
+
+### 81-search-in-rotated-sorted-array-ii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [81 Search In Rotated Sorted Array Ii](./81-search-in-rotated-sorted-array-ii) | [search-in-rotated-sorted-array-ii](./81-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.py) | 🟡 Medium | `Binary-Search` | `2026-09-06` |
+
+### 90-subsets-ii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [90 Subsets Ii](./90-subsets-ii) | [subsets-ii](./90-subsets-ii/subsets-ii.py) | 🟡 Medium | `Recursion` | `2026-10-28` |
+
+### 907-koko-eating-bananas (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [907 Koko Eating Bananas](./907-koko-eating-bananas) | [koko-eating-bananas](./907-koko-eating-bananas/koko-eating-bananas.py) | 🟡 Medium | `General` | `2026-09-08` |
+
+### 940-fruit-into-baskets (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [940 Fruit Into Baskets](./940-fruit-into-baskets) | [fruit-into-baskets](./940-fruit-into-baskets/fruit-into-baskets.py) | 🟡 Medium | `General` | `2026-10-29` |
 
 ---
 
