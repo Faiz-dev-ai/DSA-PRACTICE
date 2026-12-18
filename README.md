@@ -6,21 +6,22 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **72** | 0 | 72 | 0 | `2026-12-18` |
+| **85** | 0 | 85 | 0 | `2026-12-18` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (5)
+### DSA (6)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1004. Count all subsequences with sum K](./DSA/General/count-all-subsequences-with-sum-k) | [PY](./DSA/General/count-all-subsequences-with-sum-k/solution.py) | ⚪ Unspecified | `General` | `2026-10-25` |
 | 0002 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-head-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
-| 0003 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
-| 0004 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
-| 0005 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
+| 0003 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
+| 0004 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
+| 0005 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
+| 0006 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
 
 ### 1-two-sum (1)
 
@@ -93,6 +94,12 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1408 Find The Smallest Divisor Given A Threshold](./1408-find-the-smallest-divisor-given-a-threshold) | [find-the-smallest-divisor-given-a-threshold](./1408-find-the-smallest-divisor-given-a-threshold/find-the-smallest-divisor-given-a-threshold.py) | 🟡 Medium | `General` | `2026-09-10` |
+
+### 1411-convert-binary-number-in-a-linked-list-to-integer (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1411 Convert Binary Number In A Linked List To Integer](./1411-convert-binary-number-in-a-linked-list-to-integer) | [convert-binary-number-in-a-linked-list-to-integer](./1411-convert-binary-number-in-a-linked-list-to-integer/convert-binary-number-in-a-linked-list-to-integer.py) | 🟡 Medium | `Linked-List` | `2026-12-16` |
 
 ### 1444-number-of-steps-to-reduce-a-number-to-zero (1)
 
@@ -208,6 +215,12 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [2058 Concatenation Of Array](./2058-concatenation-of-array) | [concatenation-of-array](./2058-concatenation-of-array/concatenation-of-array.py) | 🟡 Medium | `Arrays` | `2026-10-19` |
 
+### 206-reverse-linked-list (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [206 Reverse Linked List](./206-reverse-linked-list) | [reverse-linked-list](./206-reverse-linked-list/reverse-linked-list.py) | 🟡 Medium | `Linked-List` | `2026-12-12` |
+
 ### 209-minimum-size-subarray-sum (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
@@ -250,6 +263,24 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [231 Power Of Two](./231-power-of-two) | [power-of-two](./231-power-of-two/power-of-two.py) | 🟡 Medium | `General` | `2026-10-14` |
 
+### 234-palindrome-linked-list (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [234 Palindrome Linked List](./234-palindrome-linked-list) | [palindrome-linked-list](./234-palindrome-linked-list/palindrome-linked-list.py) | 🟡 Medium | `Linked-List` | `2026-12-13` |
+
+### 237-delete-node-in-a-linked-list (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [237 Delete Node In A Linked List](./237-delete-node-in-a-linked-list) | [delete-node-in-a-linked-list](./237-delete-node-in-a-linked-list/delete-node-in-a-linked-list.py) | 🟡 Medium | `Linked-List` | `2026-12-11` |
+
+### 24-swap-nodes-in-pairs (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [24 Swap Nodes In Pairs](./24-swap-nodes-in-pairs) | [swap-nodes-in-pairs](./24-swap-nodes-in-pairs/swap-nodes-in-pairs.py) | 🟡 Medium | `General` | `2026-12-13` |
+
 ### 240-search-a-2d-matrix-ii (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
@@ -261,6 +292,12 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [242 Valid Anagram](./242-valid-anagram) | [valid-anagram](./242-valid-anagram/valid-anagram.py) | 🟡 Medium | `Strings` | `2026-10-06` |
+
+### 2573-remove-nodes-from-linked-list (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [2573 Remove Nodes From Linked List](./2573-remove-nodes-from-linked-list) | [remove-nodes-from-linked-list](./2573-remove-nodes-from-linked-list/remove-nodes-from-linked-list.py) | 🟡 Medium | `Linked-List` | `2026-12-15` |
 
 ### 26-remove-duplicates-from-sorted-array (1)
 
@@ -424,6 +461,12 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [81 Search In Rotated Sorted Array Ii](./81-search-in-rotated-sorted-array-ii) | [search-in-rotated-sorted-array-ii](./81-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.py) | 🟡 Medium | `Binary-Search` | `2026-09-06` |
 
+### 82-remove-duplicates-from-sorted-list-ii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [82 Remove Duplicates From Sorted List Ii](./82-remove-duplicates-from-sorted-list-ii) | [remove-duplicates-from-sorted-list-ii](./82-remove-duplicates-from-sorted-list-ii/remove-duplicates-from-sorted-list-ii.py) | 🟡 Medium | `General` | `2026-12-11` |
+
 ### 83-remove-duplicates-from-sorted-list (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
@@ -441,6 +484,12 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [907 Koko Eating Bananas](./907-koko-eating-bananas) | [koko-eating-bananas](./907-koko-eating-bananas/koko-eating-bananas.py) | 🟡 Medium | `General` | `2026-09-08` |
+
+### 92-reverse-linked-list-ii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [92 Reverse Linked List Ii](./92-reverse-linked-list-ii) | [reverse-linked-list-ii](./92-reverse-linked-list-ii/reverse-linked-list-ii.py) | 🟡 Medium | `Linked-List` | `2026-12-12` |
 
 ### 940-fruit-into-baskets (1)
 
