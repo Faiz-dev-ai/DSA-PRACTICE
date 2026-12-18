@@ -6,20 +6,21 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **71** | 0 | 71 | 0 | `2026-12-03` |
+| **72** | 0 | 72 | 0 | `2026-12-18` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (4)
+### DSA (5)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1004. Count all subsequences with sum K](./DSA/General/count-all-subsequences-with-sum-k) | [PY](./DSA/General/count-all-subsequences-with-sum-k/solution.py) | ⚪ Unspecified | `General` | `2026-10-25` |
-| 0002 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
-| 0003 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
-| 0004 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
+| 0002 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-head-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
+| 0003 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
+| 0004 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
+| 0005 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
 
 ### 1-two-sum (1)
 
@@ -177,6 +178,12 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1993 Sum Of All Subset Xor Totals](./1993-sum-of-all-subset-xor-totals) | [sum-of-all-subset-xor-totals](./1993-sum-of-all-subset-xor-totals/sum-of-all-subset-xor-totals.py) | 🟡 Medium | `Recursion` | `2026-10-22` |
 
+### 203-remove-linked-list-elements (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [203 Remove Linked List Elements](./203-remove-linked-list-elements) | [remove-linked-list-elements](./203-remove-linked-list-elements/remove-linked-list-elements.py) | 🟡 Medium | `Linked-List` | `2026-12-10` |
+
 ### 2047-find-a-peak-element-ii (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
@@ -206,6 +213,12 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [209 Minimum Size Subarray Sum](./209-minimum-size-subarray-sum) | [minimum-size-subarray-sum](./209-minimum-size-subarray-sum/minimum-size-subarray-sum.py) | 🟡 Medium | `Arrays` | `2026-10-28` |
+
+### 216-combination-sum-iii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [216 Combination Sum Iii](./216-combination-sum-iii) | [combination-sum-iii](./216-combination-sum-iii/combination-sum-iii.py) | 🟡 Medium | `Recursion` | `2026-12-04` |
 
 ### 217-contains-duplicate (1)
 
@@ -321,6 +334,12 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [39 Combination Sum](./39-combination-sum) | [combination-sum](./39-combination-sum/combination-sum.py) | 🟡 Medium | `Recursion` | `2026-10-26` |
 
+### 40-combination-sum-ii (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [40 Combination Sum Ii](./40-combination-sum-ii) | [combination-sum-ii](./40-combination-sum-ii/combination-sum-ii.py) | 🟡 Medium | `Recursion` | `2026-12-09` |
+
 ### 46-permutations (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
@@ -404,6 +423,12 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [81 Search In Rotated Sorted Array Ii](./81-search-in-rotated-sorted-array-ii) | [search-in-rotated-sorted-array-ii](./81-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.py) | 🟡 Medium | `Binary-Search` | `2026-09-06` |
+
+### 83-remove-duplicates-from-sorted-list (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [83 Remove Duplicates From Sorted List](./83-remove-duplicates-from-sorted-list) | [remove-duplicates-from-sorted-list](./83-remove-duplicates-from-sorted-list/remove-duplicates-from-sorted-list.py) | 🟡 Medium | `General` | `2026-12-10` |
 
 ### 90-subsets-ii (1)
 
