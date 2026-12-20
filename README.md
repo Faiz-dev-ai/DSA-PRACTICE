@@ -6,22 +6,23 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **85** | 0 | 85 | 0 | `2026-12-18` |
+| **86** | 0 | 86 | 0 | `2026-12-20` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (6)
+### DSA (7)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1004. Count all subsequences with sum K](./DSA/General/count-all-subsequences-with-sum-k) | [PY](./DSA/General/count-all-subsequences-with-sum-k/solution.py) | ⚪ Unspecified | `General` | `2026-10-25` |
 | 0002 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-head-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
-| 0003 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
-| 0004 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
-| 0005 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
-| 0006 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
+| 0003 | [905. Deletion of the Kth element of Linked List](./DSA/Linked-List/deletion-of-the-kth-element-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-kth-element-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-20` |
+| 0004 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
+| 0005 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
+| 0006 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
+| 0007 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
 
 ### 1-two-sum (1)
 
