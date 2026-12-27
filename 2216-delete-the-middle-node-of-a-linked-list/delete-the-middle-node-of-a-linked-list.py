@@ -1,28 +1,28 @@
 class Solution:
     def deleteMiddle(self, head: ListNode | None) -> ListNode | None:
-        answer = []
+        if head is None or head.next is None:
+            return None
+
+        count = 0
         temp = head
 
+        # Count the nodes
         while temp is not None:
-            answer.append(temp.val)
+            count += 1
             temp = temp.next
 
-        n = len(answer)
-        half = n // 2
+        half = count // 2
 
-        if n == 0:
-            return None
-
-        answer.pop(half)
-
-        if len(answer) == 0:
-            return None
-
-        head = ListNode(answer[0])
+        # Reach the preceding node
         temp = head
+        pos = 1
 
-        for i in range(1, len(answer)):
-            temp.next = ListNode(answer[i])
+        while temp is not None and pos < half:
+            pos += 1
             temp = temp.next
+
+        # Delete the middle node
+        if temp is not None and temp.next is not None:
+            temp.next = temp.next.next
 
         return head
