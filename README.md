@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **86** | 0 | 86 | 0 | `2026-12-20` |
+| **87** | 0 | 87 | 0 | `2026-12-29` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (7)
+### DSA (8)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -22,7 +22,8 @@
 | 0004 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
 | 0005 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
 | 0006 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
-| 0007 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
+| 0007 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
+| 0008 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
 
 ### 1-two-sum (1)
 
@@ -227,6 +228,12 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [209 Minimum Size Subarray Sum](./209-minimum-size-subarray-sum) | [minimum-size-subarray-sum](./209-minimum-size-subarray-sum/minimum-size-subarray-sum.py) | 🟡 Medium | `Arrays` | `2026-10-28` |
+
+### 21-merge-two-sorted-lists (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [21 Merge Two Sorted Lists](./21-merge-two-sorted-lists) | [merge-two-sorted-lists](./21-merge-two-sorted-lists/merge-two-sorted-lists.py) | 🟡 Medium | `General` | `2026-12-21` |
 
 ### 216-combination-sum-iii (1)
 
