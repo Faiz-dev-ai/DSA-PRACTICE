@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **89** | 0 | 89 | 0 | `2026-12-29` |
+| **90** | 0 | 90 | 0 | `2026-12-29` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (10)
+### DSA (11)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -25,7 +25,8 @@
 | 0007 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
 | 0008 | [941. Insertion at the head of Linked List](./DSA/Linked-List/insertion-at-the-head-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-head-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
 | 0009 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
-| 0010 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
+| 0010 | [958. Insertion at the tail of Linked List](./DSA/Linked-List/insertion-at-the-tail-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-tail-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
+| 0011 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
 
 ### 1-two-sum (1)
 
