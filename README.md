@@ -6,28 +6,29 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **91** | 0 | 91 | 0 | `2026-12-29` |
+| **92** | 0 | 92 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (12)
+### DSA (13)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1004. Count all subsequences with sum K](./DSA/General/count-all-subsequences-with-sum-k) | [PY](./DSA/General/count-all-subsequences-with-sum-k/solution.py) | ⚪ Unspecified | `General` | `2026-10-25` |
-| 0002 | [891. Delete the element with value X](./DSA/General/delete-the-element-with-value-x) | [PY](./DSA/General/delete-the-element-with-value-x/solution.py) | ⚪ Unspecified | `General` | `2026-12-29` |
-| 0003 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-head-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
-| 0004 | [905. Deletion of the Kth element of Linked List](./DSA/Linked-List/deletion-of-the-kth-element-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-kth-element-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-20` |
-| 0005 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
-| 0006 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
-| 0007 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
-| 0008 | [941. Insertion at the head of Linked List](./DSA/Linked-List/insertion-at-the-head-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-head-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
-| 0009 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
-| 0010 | [958. Insertion at the tail of Linked List](./DSA/Linked-List/insertion-at-the-tail-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-tail-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
-| 0011 | [967. Insertion before the value X in Linked List](./DSA/Linked-List/insertion-before-the-value-x-in-ll) | [PY](./DSA/Linked-List/insertion-before-the-value-x-in-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
-| 0012 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
+| 0002 | [892. Delete Tail of Doubly Linked List](./DSA/General/delete-tail-of-dll) | [PY](./DSA/General/delete-tail-of-dll/solution.py) | ⚪ Unspecified | `Linked-List` | `2027-01-02` |
+| 0003 | [891. Delete the element with value X](./DSA/General/delete-the-element-with-value-x) | [PY](./DSA/General/delete-the-element-with-value-x/solution.py) | ⚪ Unspecified | `General` | `2026-12-29` |
+| 0004 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-head-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
+| 0005 | [905. Deletion of the Kth element of Linked List](./DSA/Linked-List/deletion-of-the-kth-element-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-kth-element-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-20` |
+| 0006 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [PY](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
+| 0007 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [PY](./DSA/Strings/generate-binary-strings-without-consecutive-1s/solution.py) | ⚪ Unspecified | `Binary-Search` | `2026-10-25` |
+| 0008 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-02` |
+| 0009 | [941. Insertion at the head of Linked List](./DSA/Linked-List/insertion-at-the-head-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-head-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
+| 0010 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
+| 0011 | [958. Insertion at the tail of Linked List](./DSA/Linked-List/insertion-at-the-tail-of-ll) | [PY](./DSA/Linked-List/insertion-at-the-tail-of-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
+| 0012 | [967. Insertion before the value X in Linked List](./DSA/Linked-List/insertion-before-the-value-x-in-ll) | [PY](./DSA/Linked-List/insertion-before-the-value-x-in-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2026-12-29` |
+| 0013 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [PY](./DSA/Recursion/subsets-ii/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-03` |
 
 ### 1-two-sum (1)
 
